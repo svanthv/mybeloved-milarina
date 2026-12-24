@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211719">
+  <title>The Christmas Archive ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <!-- PASSWORD SCREEN -->
+  <section class="password-screen" id="passwordScreen">
+    <div class="password-card">
+
+      <div class="tiny-sparkle">✦　♡　✦</div>
+      <div class="gift-icon">🎁</div>
+
+      <p class="eyebrow">A LITTLE SECRET PLACE</p>
+
+      <h1>Oh, hello Maedeh!</h1>
+
+      <p>Before you enter, you'll need a little key.</p>
+
+      <input
+        type="password"
+        id="passwordInput"
+        placeholder="Your secret key"
+        maxlength="8"
+        inputmode="numeric"
+        autocomplete="off"
+      >
+
+      <button class="gold-button" id="unlockButton">
+        UNLOCK MY CHRISTMAS ♡
+      </button>
+
+      <p class="message" id="passwordMessage" aria-live="polite"></p>
+
+      <small>MADE WITH LOVE · JUST FOR YOU</small>
+
+    </div>
+  </section>
+
+
+  <!-- ENTRANCE -->
+  <section class="entrance" id="entrance">
+
+    <div class="entrance-content">
+
+      <p class="eyebrow">CHRISTMAS · 2026</p>
+
+      <h1>
+        A little place<br>
+        <em>just for you</em>
+      </h1>
+
+      <p class="intro">
+        Dear Maedeh,<br>
+        I've been keeping something special for you.
+      </p>
+
+      <div class="door-scene">
+
+        <div class="door-glow"></div>
+
+        <div class="door-frame">
+
+          <div class="wreath">❧<span>✦</span></div>
+
+          <div class="door" id="door">
+            <div class="door-inset inset-one"></div>
+            <div class="door-inset inset-two"></div>
+            <div class="door-handle"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <button class="outline-button" id="openDoor">
+        OPEN THE DOOR <span>✦</span>
+      </button>
+
+      <p class="bottom-note">MADE WITH LOVE · JUST FOR YOU</p>
+
+    </div>
+
+  </section>
+
+
+  <!-- MAIN ARCHIVE -->
+  <main class="archive" id="archive">
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+
+      <a class="brand" href="#home">
+        THE CHRISTMAS  <span>♡</span>
+      </a>
+
+      <nav>
+        <a href="#our-world">OUR WORLD</a>
+        <a href="#purple-corner">PURPLE CORNER</a>
+        <a href="#music-room">MUSIC</a>
+      </nav>
+
+      <span class="date-stamp">DECEMBER 25, 2026</span>
+
+    </header>
+
+
+    <!-- HERO ROOM -->
+    <section class="hero-room" id="home">
+
+      <div class="room-photo"></div>
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">A LITTLE WORLD OF OUR OWN</p>
+
+        <h2>
+          Welcome home,<br>
+          <em>Milarina.</em>
+        </h2>
+
+        <p>Some memories deserve a place of their own.</p>
+
+        <a class="gold-button link-button" href="#our-world">
+          COME ON IN <span>↓</span>
+        </a>
+
+      </div>
+
+
+      <!-- WINDOW -->
+      <div class="window-scene">
+
+        <div class="window-glass">
+          <span class="window-moon">☾</span>
+          <span class="distant-star">✦　·　✧</span>
+          <i></i>
+        </div>
+
+        <span class="window-caption">A QUIET WINTER NIGHT</span>
+
+      </div>
+
+
+      <!-- FIREPLACE -->
+      <div class="fireplace">
+
+        <div class="mantel">
+          <span>♡</span>
+          <span>✦</span>
+          <span>♡</span>
+        </div>
+
+        <div class="firebox">
+          <div class="logs"></div>
+          <div class="flame flame-a"></div>
+          <div class="flame flame-b"></div>
+          <div class="flame flame-c"></div>
+        </div>
+
+        <div class="hearth"></div>
+
+        <p>stay a little longer</p>
+
+      </div>
+
+
+      <!-- CHRISTMAS TREE -->
+      <div class="tree-wrap" aria-label="Decorated Christmas tree">
+
+        <div class="tree-star">✦</div>
+
+        <div class="tree tree-back"></div>
+        <div class="tree tree-mid"></div>
+        <div class="tree tree-front"></div>
+
+        <div class="tree-garland garland-one"></div>
+        <div class="tree-garland garland-two"></div>
+        <div class="tree-garland garland-three"></div>
+
+        <div class="ornaments" id="ornaments"></div>
+
+        <div class="tree-trunk"></div>
+        <div class="tree-skirt"></div>
+
+        <div class="tree-present present-one"></div>
+        <div class="tree-present present-two"></div>
+        <div class="tree-present present-three"></div>
+
+      </div>
+
+
+      <div class="room-note">
+        A room full of little things<br>
+        that remind me of us.
+      </div>
+
+      <a class="scroll-cue" href="#our-world">
+        SCROLL TO EXPLORE <span>⌄</span>
+      </a>
+
+    </section>
+
+
+    <!-- OUR WORLD -->
+    <section class="section intro-section" id="our-world">
+
+      <p class="eyebrow"> THE BEGINNING</p>
+
+      <h2>Our tiny corner</h2>
+
+      <p class="section-lead">
+        I LOVE YOU so much my beloved milarina
+      </p>
+
+      <div class="feature-grid">
+
+        <button class="feature-card" data-scroll="#memory-lane">
+          <span class="feature-icon">📷</span>
+          <b> Moon</b>
+          <small>moments, kept forever</small>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="feature-card" data-scroll="#purple-corner">
+          <span class="feature-icon">💜</span>
+          <b>Stars</b>
+          <small>Our normal Boys</small>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="feature-card" data-scroll="#music-room">
+          <span class="feature-icon">🎶</span>
+          <b>Sun</b>
+          <small>Songs for my lenochka</small>
+          <span class="card-arrow">↗</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- MEMORY LANE -->
+    <section class="section memory-section" id="memory-lane">
+
+      <p class="eyebrow"> LITTLE PIECES OF US</p>
+
+      <h2>Luna & Cherry</h2>
+
+      
+
+      <div class="polaroid-grid">
+
+        <figure class="polaroid tilt-left">
+          <img
+            src="assets/photos/memory-1.jpeg"
+            alt="Add your first photo"
+            onerror="this.classList.add('missing-image')"
+          >
+          <figcaption>♡</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right">
+          <img
+            src="assets/photos/memory-2.jpeg"
+            alt="Add your second photo"
+            onerror="this.classList.add('missing-image')"
+          >
+          <figcaption>A day I can't forget </figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-left">
+          <img
+            src="assets/photos/memory-3.jpeg"
+            alt="Add your third photo"
+            onerror="this.classList.add('missing-image')"
+          >
+          <figcaption>♡</figcaption>
+        </figure>
+
+      </div>
+
+    </section>
+
+
+    <!-- PURPLE CORNER -->
+    <section class="section purple-section" id="purple-corner">
+
+      <div class="purple-glow"></div>
+
+      <p class="eyebrow"> The reasons we are still alive 💜</p>
+
+      <h2>
+        Seven stars,<br>
+        <em>one little universe.</em>
+      </h2>
+
+      
+
+
+      <!-- BTS STARS -->
+      <div class="star-row" id="starRow">
+
+        <button data-star="RM" aria-label="RM star">
+          ✦<small>RM</small>
+        </button>
+
+        <button data-star="Jin" aria-label="Jin star">
+          ✦<small>JIN</small>
+        </button>
+
+        <button data-star="SUGA" aria-label="SUGA star">
+          ✦<small>SUGA</small>
+        </button>
+
+        <button data-star="j-hope" aria-label="j-hope star">
+          ✦<small>J-HOPE</small>
+        </button>
+
+        <button data-star="Jimin" aria-label="Jimin star">
+          ✦<small>JIMIN</small>
+        </button>
+
+        <button data-star="V" aria-label="V star">
+          ✦<small>V</small>
+        </button>
+
+        <button data-star="Jung Kook" aria-label="Jung Kook star">
+          ✦<small>JK</small>
+        </button>
+
+      </div>
+
+
+      <div class="star-message" id="starMessage">
+        Choose a star to reveal a little note.
+      </div>
+
+
+      <!-- TAEKOOK -->
+      <div class="taekook-card">
+
+        <div class="taekook-art">
+          <img src="assets/photos/taekook.jpeg" alt="Taekook">
+        </div>
+
+        <div>
+
+          <p class="eyebrow">OUR TAEKOOK</p>
+
+          <h3>tae & gukie</h3>
+
+        
+
+          <div class="taekook-actions">
+
+            <button class="small-button" id="taekookReveal">
+              OPEN A SECRET NOTE
+            </button>
+
+            <a class="small-button ghost" href="#memory-lane">
+              BACK TO MEMORIES
+            </a>
+
+          </div>
+
+          <p class="secret-note" id="taekookNote" hidden>
+            SO Pretty I could Die ♡
+          </p>
+
+        </div>
+
+      </div>
+
+   
+
+    </section>
+
+
+    <!-- MUSIC ROOM -->
+    <section class="section music-section" id="music-room">
+
+      <p class="eyebrow">04 — THE LISTENING ROOM</p>
+
+      <h2>Put a record on</h2>
+
+      <p class="section-lead">
+        Choose a song, then drop its card onto the gramophone.
+      </p>
+
+
+      <div class="music-layout">
+
+        <!-- GRAMOPHONE -->
+        <div class="gramophone-area">
+
+          <div class="gramophone">
+
+            <div class="horn">
+              <div class="horn-inner"></div>
+            </div>
+
+            <div class="arm"></div>
+
+            <div class="record" id="record">
+              <div class="record-label">
+                ♡
+                <small>MAEDEH</small>
+              </div>
+            </div>
+
+            <div class="gram-base">
+              <span>THE LITTLE LISTENING ROOM</span>
+            </div>
+
+          </div>
+
+
+          <p class="now-playing" id="nowPlaying">
+            NOTHING PLAYING YET
+          </p>
+
+          <audio id="audioPlayer" preload="none"></audio>
+
+
+          <div class="player-controls">
+
+            <button id="prevTrack" aria-label="Previous song">
+              |◀
+            </button>
+
+            <button id="playPause" aria-label="Play or pause">
+              ▶
+            </button>
+
+            <button id="nextTrack" aria-label="Next song">
+              ▶|
+            </button>
+
+          </div>
+
+
+          <input
+            type="range"
+            id="seekBar"
+            min="0"
+            max="100"
+            value="0"
+            aria-label="Song position"
+          >
+
+        </div>
+
+
+        <!-- PLAYLIST -->
+        <div class="playlist-panel">
+
+          <div class="playlist-heading">
+            <h3>Tonight's records</h3>
+            <span>DRAG A CARD ↙</span>
+          </div>
+
+
+          <div id="playlist" class="playlist">
+
+            <button
+              class="track-card"
+              draggable="true"
+              data-src="assets/music/song-1.mp3"
+              
+            >
+              <span class="vinyl-mini">♫</span>
+
+              <span>
+                <b>our first song</b>
+                
+              </span>
+
+              <span>＋</span>
+            </button>
+
+
+            <button
+              class="track-card"
+              draggable="true"
+              data-src="assets/music/song-2.mp3"
+              
+            >
+              <span class="vinyl-mini">♫</span>
+
+              <span>
+                <b>Bangtan's Song</b>
+                
+              </span>
+
+              <span>＋</span>
+            </button>
+
+
+            <button
+              class="track-card"
+              draggable="true"
+              data-src="assets/music/song-3.mp3"
+              
+            >
+              <span class="vinyl-mini">♫</span>
+
+              <span>
+                <b>Our second song</b>
+                
+              </span>
+
+              <span>＋</span>
+            </button>
+
+          </div>
+
+
+          <label class="upload-label" for="songUpload">
+            ＋ ADD YOUR OWN AUDIO FILES
+          </label>
+
+          <input
+            type="file"
+            id="songUpload"
+            accept="audio/*"
+            multiple
+            hidden
+          >
+
+          
+
+          <div class="drop-target" id="dropTarget">
+            DROP YOUR CHOSEN RECORD HERE ♡
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- LETTER -->
+    <section class="letter-section">
+      <div class="letter-paper">
+
+        <p class="eyebrow">A NOTE FOR YOU</p>
+      
+        <div class="wax-seal">♡</div>
+      
+        <h2>Dear Maedeh,</h2>
+      
+        <p>
+          I don’t think you truly understand how grateful I am
+          that life brought you into mine. From the bottom of my
+          heart, I’m so proud and lucky to have you. You’re one
+          of the most beautiful parts of my life, and I hope you
+          never forget that.
+        </p>
+      
+        <p>
+          Maybe I haven’t always been the friend you wished for.
+          Maybe there were times I could’ve done better, times I
+          didn’t show up enough, or moments when I failed to show
+          you how much you mean to me. But please know that none
+          of that has ever meant I love you any less.
+        </p>
+      
+        <p>
+          Because I really do love you. More than you could ever
+          imagine, and probably more than I know how to express.
+        </p>
+      
+        <p>
+          If there’s one thing I want you to take from this letter,
+          it’s that I’m genuinely, endlessly grateful for you.
+        </p>
+      
+        <p>
+          I’m so glad life gave me you. 
+        </p>
+      
+        <p>
+          Merry Christmas, my favourite person. May life be as
+          gentle with you as you’ve made so many of my days.
+        </p>
+      
+        <p class="signature">
+          Always, your Solnyshko ♡
+        </p>
+      
+      </div>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      MADE OF MEMORIES · WRAPPED IN TAE HUG <span>✦</span>
+    </footer>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
